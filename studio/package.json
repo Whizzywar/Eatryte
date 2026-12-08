@@ -1,0 +1,20 @@
+{
+  "name": "eatryte-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "sanity dev",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "migrate": "node scripts/migrate-posts.mjs",
+    "migrate:run": "node scripts/migrate-posts.mjs --run"
+  },
+  "dependencies": {
+    "@sanity/vision": "^3.99.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sanity": "^3.99.0",
+    "styled-components": "^6.1.15"
+  }
+}
