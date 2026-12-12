@@ -21,7 +21,6 @@ export const IMG = {
 };
 
 export const NAV = [
-  
   ["Story", "/our-story"],
   ["Menu", "/menu"],
   ["Gallery", "/gallery"],

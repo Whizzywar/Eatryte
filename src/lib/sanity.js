@@ -1,6 +1,6 @@
 import { createClient } from "@sanity/client";
 
-const projectId = import.meta.env.VITE_SANITY_PROJECT_ID;
+const projectId = import.meta.env.VITE_SANITY_PROJECT_ID; "otb75znj"
 const dataset = import.meta.env.VITE_SANITY_DATASET || "production";
 
 // If no project ID is set yet, the site falls back to the posts in src/data.js.
