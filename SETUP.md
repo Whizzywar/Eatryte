@@ -22,7 +22,7 @@ Two parts: the **Studio** (the admin page where you write posts) and your **webs
    ```bash
    npx sanity deploy
    ```
-   Pick a name, for example `eatryte`, and your admin page will be at `https://eatryte.sanity.studio`.
+   
 
 
 ## Part 2: Connect your website

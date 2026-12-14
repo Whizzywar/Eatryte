@@ -13,7 +13,11 @@ function useFetch(query, params, enabled) {
     sanity
       .fetch(query, params)
       .then((data) => !cancelled && setState({ data, loading: false, error: null }))
-      .catch((error) => !cancelled && setState({ data: null, loading: false, error }));
+      .catch((error) => {
+        // Shows the real reason in the browser console (press F12), for example a CORS or dataset problem
+        console.error("Sanity request failed:", error);
+        if (!cancelled) setState({ data: null, loading: false, error });
+      });
     return () => {
       cancelled = true;
     };

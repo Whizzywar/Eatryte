@@ -94,5 +94,4 @@ Your current posts live in `data.js`. Once you set the project ID, the site show
 
 - **Until you set `VITE_SANITY_PROJECT_ID`**, the blog keeps showing the posts in `data.js`. Once it is set, only Sanity posts show, so copy your existing posts into Sanity first. A Sanity project with no published posts shows "No stories yet".
 - **Categories** (News, Recipes, Stories, Events) are listed in `studio/schemaTypes/post.js`. Edit that list to rename them. They become the filter buttons on the blog page.
-- **Photos:** upload landscape photos at least 1600px wide, and fill in the alternative text.
 - **WhatsApp and Facebook link previews** will not show each post's own title and image, because the site draws its pages in the browser. Google can still read the posts.
